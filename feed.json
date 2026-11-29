@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29 07:38 UTC",
-  "updated_at": "2026-11-29 07:38 UTC",
+  "updated": "2026-11-29 19:18 UTC",
+  "updated_at": "2026-11-29 19:18 UTC",
   "items": [
     {
       "title": "Gewinnspiele",
@@ -92,6 +92,30 @@
         "entry": false
       },
       "verification_reason": "Direkte Veranstalterseite nicht nachgewiesen; Gültige Teilnahmefrist nicht nachgewiesen; Kostenlose Teilnahme nicht nachgewiesen; Teilnahmeberechtigung für das Land nicht nachgewiesen; Teilnahmemöglichkeit nicht nachgewiesen",
+      "freeEntry": false,
+      "eligibleCountriesVerified": false,
+      "deadlineVerified": false,
+      "directEntryVerified": false,
+      "review_status": "noch_pruefen"
+    },
+    {
+      "title": "K.I.Z & Ikkimel „Nur für Frauen“: Gewinn Tickets!",
+      "url": "https://fm4.orf.at/story/KIZ-nurfuerfrauen-vl-100",
+      "country": "Österreich",
+      "published": "2026-11-29",
+      "deadline": "",
+      "category": "Sachpreise",
+      "source": "fm4.orf.at",
+      "description": "Gefundene Veranstalteraktion: Teilnahmebedingungen und Aktualität selbst prüfen.",
+      "verified": false,
+      "verification": {
+        "direct_link": true,
+        "deadline": false,
+        "free": true,
+        "country": false,
+        "entry": false
+      },
+      "verification_reason": "Gültige Teilnahmefrist nicht nachgewiesen; Teilnahmeberechtigung für das Land nicht nachgewiesen; Teilnahmemöglichkeit nicht nachgewiesen",
       "freeEntry": false,
       "eligibleCountriesVerified": false,
       "deadlineVerified": false,
@@ -222,14 +246,14 @@
   "errors": [],
   "diagnostics": {
     "criteria_met": {
-      "direct_link": 4,
+      "direct_link": 5,
       "deadline": 0,
-      "free": 3,
+      "free": 4,
       "country": 0,
       "entry": 0
     },
     "verified": 0,
-    "unverified": 9
+    "unverified": 10
   },
   "schema_version": 2
 }
