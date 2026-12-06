@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06 00:14 UTC",
-  "updated_at": "2026-12-06 00:14 UTC",
+  "updated": "2026-12-06 15:48 UTC",
+  "updated_at": "2026-12-06 15:48 UTC",
   "items": [
     {
       "title": "Gewinnspiele",
@@ -68,6 +68,30 @@
         "entry": false
       },
       "verification_reason": "Gültige Teilnahmefrist nicht nachgewiesen; Kostenlose Teilnahme nicht nachgewiesen; Teilnahmeberechtigung für das Land nicht nachgewiesen; Teilnahmemöglichkeit nicht nachgewiesen",
+      "freeEntry": false,
+      "eligibleCountriesVerified": false,
+      "deadlineVerified": false,
+      "directEntryVerified": false,
+      "review_status": "noch_pruefen"
+    },
+    {
+      "title": "Bob-Siege für Friedrich und Nolte ins Innsbruck",
+      "url": "https://www.antenne.de/nachrichten/sport/olympiasiegerinnen-noltelevi-gewinnen-zweierbob-weltcup",
+      "country": "Deutschland",
+      "published": "2026-12-06",
+      "deadline": "",
+      "category": "Sonstiges",
+      "source": "www.antenne.de",
+      "description": "Gefundene Veranstalteraktion: Teilnahmebedingungen und Aktualität selbst prüfen.",
+      "verified": false,
+      "verification": {
+        "direct_link": false,
+        "deadline": false,
+        "free": false,
+        "country": false,
+        "entry": false
+      },
+      "verification_reason": "Direkte Veranstalterseite nicht nachgewiesen; Gültige Teilnahmefrist nicht nachgewiesen; Kostenlose Teilnahme nicht nachgewiesen; Teilnahmeberechtigung für das Land nicht nachgewiesen; Teilnahmemöglichkeit nicht nachgewiesen",
       "freeEntry": false,
       "eligibleCountriesVerified": false,
       "deadlineVerified": false,
@@ -229,7 +253,7 @@
       "entry": 0
     },
     "verified": 0,
-    "unverified": 9
+    "unverified": 10
   },
   "schema_version": 2
 }
