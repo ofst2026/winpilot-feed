@@ -1,139 +1,18 @@
 {
-  "updated": "2026-12-13 21:56 UTC",
-  "updated_at": "2026-12-13 21:56 UTC",
-  "items": [
-    {
-      "title": "Die ANTENNE BAYERN Fankurve - Tickets für den FC Bayern!",
-      "url": "https://www.antenne.de/programm/aktionen/die-antenne-bayern-fankurve",
-      "country": "Deutschland",
-      "published": "2026-12-13",
-      "deadline": "",
-      "category": "Sachpreise",
-      "source": "www.antenne.de",
-      "description": "Gefundene Veranstalteraktion: Teilnahmebedingungen und Aktualität selbst prüfen.",
-      "verified": false,
-      "verification": {
-        "direct_link": false,
-        "deadline": false,
-        "free": false,
-        "country": false,
-        "entry": false
-      },
-      "verification_reason": "Direkte Veranstalterseite nicht nachgewiesen; Gültige Teilnahmefrist nicht nachgewiesen; Kostenlose Teilnahme nicht nachgewiesen; Teilnahmeberechtigung für das Land nicht nachgewiesen; Teilnahmemöglichkeit nicht nachgewiesen",
-      "freeEntry": false,
-      "eligibleCountriesVerified": false,
-      "deadlineVerified": false,
-      "directEntryVerified": false,
-      "review_status": "noch_pruefen"
-    },
-    {
-      "title": "Handarbeit statt KI: Kathalina holt zwei Preise",
-      "url": "https://oe3.orf.at/story/kathalina_gewinnt_weihnachtskartenwettbewerb100",
-      "country": "Österreich",
-      "published": "2026-12-13",
-      "deadline": "",
-      "category": "Reisen",
-      "source": "oe3.orf.at",
-      "description": "Gefundene Veranstalteraktion: Teilnahmebedingungen und Aktualität selbst prüfen.",
-      "verified": false,
-      "verification": {
-        "direct_link": false,
-        "deadline": false,
-        "free": false,
-        "country": false,
-        "entry": false
-      },
-      "verification_reason": "Direkte Veranstalterseite nicht nachgewiesen; Gültige Teilnahmefrist nicht nachgewiesen; Kostenlose Teilnahme nicht nachgewiesen; Teilnahmeberechtigung für das Land nicht nachgewiesen; Teilnahmemöglichkeit nicht nachgewiesen",
-      "freeEntry": false,
-      "eligibleCountriesVerified": false,
-      "deadlineVerified": false,
-      "directEntryVerified": false,
-      "review_status": "noch_pruefen"
-    },
-    {
-      "title": "Film: „Dune: Part Three“: Tickets zur FM4 Kinopremiere gewinnen!",
-      "url": "https://fm4.orf.at/story/fm4kinopremieredune3-100",
-      "country": "Österreich",
-      "published": "2026-12-13",
-      "deadline": "",
-      "category": "Sachpreise",
-      "source": "fm4.orf.at",
-      "description": "Gefundene Veranstalteraktion: Teilnahmebedingungen und Aktualität selbst prüfen.",
-      "verified": false,
-      "verification": {
-        "direct_link": true,
-        "deadline": false,
-        "free": true,
-        "country": false,
-        "entry": false
-      },
-      "verification_reason": "Gültige Teilnahmefrist nicht nachgewiesen; Teilnahmeberechtigung für das Land nicht nachgewiesen; Teilnahmemöglichkeit nicht nachgewiesen",
-      "freeEntry": false,
-      "eligibleCountriesVerified": false,
-      "deadlineVerified": false,
-      "directEntryVerified": false,
-      "review_status": "noch_pruefen"
-    },
-    {
-      "title": "Sichert euch die Tickets Gänsehaut-Garantie beim SWR3 Weihnachtssingen mit dem VfB Stuttgart",
-      "url": "https://www.swr3.de/events/unsere-events/weihnachtssingen-vfb-stuttgart-100.html",
-      "country": "Deutschland",
-      "published": "2026-12-13",
-      "deadline": "",
-      "category": "Sachpreise",
-      "source": "www.swr3.de",
-      "description": "Gefundene Veranstalteraktion: Teilnahmebedingungen und Aktualität selbst prüfen.",
-      "verified": false,
-      "verification": {
-        "direct_link": false,
-        "deadline": false,
-        "free": false,
-        "country": false,
-        "entry": false
-      },
-      "verification_reason": "Direkte Veranstalterseite nicht nachgewiesen; Gültige Teilnahmefrist nicht nachgewiesen; Kostenlose Teilnahme nicht nachgewiesen; Teilnahmeberechtigung für das Land nicht nachgewiesen; Teilnahmemöglichkeit nicht nachgewiesen",
-      "freeEntry": false,
-      "eligibleCountriesVerified": false,
-      "deadlineVerified": false,
-      "directEntryVerified": false,
-      "review_status": "noch_pruefen"
-    },
-    {
-      "title": "Events & Tickets",
-      "url": "https://www.radio7.de/zuhause",
-      "country": "Deutschland",
-      "published": "2026-12-13",
-      "deadline": "",
-      "category": "Sachpreise",
-      "source": "www.radio7.de",
-      "description": "Gefundene Veranstalteraktion: Teilnahmebedingungen und Aktualität selbst prüfen.",
-      "verified": false,
-      "verification": {
-        "direct_link": true,
-        "deadline": false,
-        "free": false,
-        "country": false,
-        "entry": false
-      },
-      "verification_reason": "Gültige Teilnahmefrist nicht nachgewiesen; Kostenlose Teilnahme nicht nachgewiesen; Teilnahmeberechtigung für das Land nicht nachgewiesen; Teilnahmemöglichkeit nicht nachgewiesen",
-      "freeEntry": false,
-      "eligibleCountriesVerified": false,
-      "deadlineVerified": false,
-      "directEntryVerified": false,
-      "review_status": "noch_pruefen"
-    }
-  ],
+  "updated": "2026-12-14 16:06 UTC",
+  "updated_at": "2026-12-14 16:06 UTC",
+  "items": [],
   "errors": [],
   "diagnostics": {
     "criteria_met": {
-      "direct_link": 2,
+      "direct_link": 0,
       "deadline": 0,
-      "free": 1,
+      "free": 0,
       "country": 0,
       "entry": 0
     },
     "verified": 0,
-    "unverified": 5
+    "unverified": 0
   },
   "schema_version": 2
 }
